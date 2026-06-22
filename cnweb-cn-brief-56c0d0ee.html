@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>再次遇见 · leyu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #faf9f8;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2rem 1rem 3rem;
+            min-height: 100vh;
+            color: #1e1e1e;
+            line-height: 1.65;
+        }
+
+        .page {
+            max-width: 680px;
+            width: 100%;
+            margin: 0 auto;
+        }
+
+        /* 极简标题区 */
+        .opening {
+            margin-bottom: 3rem;
+            border-bottom: 1px solid #eae7e4;
+            padding-bottom: 1.8rem;
+        }
+
+        .opening p {
+            font-size: 1.1rem;
+            letter-spacing: 0.02em;
+            color: #3d3d3d;
+        }
+
+        .opening .signature-line {
+            font-size: 0.85rem;
+            color: #99948f;
+            margin-top: 0.4rem;
+        }
+
+        h1 {
+            font-weight: 400;
+            font-size: 2.4rem;
+            margin: 0 0 0.25rem 0;
+            letter-spacing: -0.02em;
+            color: #1a1a1a;
+        }
+
+        h2 {
+            font-weight: 450;
+            font-size: 1.6rem;
+            margin: 2.8rem 0 1rem 0;
+            letter-spacing: -0.01em;
+            border-left: 3px solid #d4cdc6;
+            padding-left: 0.75rem;
+        }
+
+        p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+            color: #2a2a2a;
+        }
+
+        a {
+            color: #1e3a5f;
+            text-decoration: none;
+            border-bottom: 1px solid #c7bfb8;
+            padding-bottom: 1px;
+            transition: border-color 0.15s, color 0.15s;
+        }
+
+        a:hover {
+            border-bottom-color: #1e3a5f;
+            color: #0f2a42;
+        }
+
+        /* 特点列表 — 极简卡片感 */
+        .features {
+            list-style: none;
+            margin: 2rem 0 2.8rem 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 1.2rem;
+        }
+
+        .features li {
+            background: #ffffff;
+            padding: 1.4rem 1.6rem;
+            border-radius: 0;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.03), 0 1px 2px rgba(0,0,0,0.02);
+            border: 1px solid #edeae6;
+            transition: box-shadow 0.2s;
+        }
+
+        .features li:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .features .term {
+            display: block;
+            font-weight: 500;
+            font-size: 1.15rem;
+            margin-bottom: 0.35rem;
+            color: #1e1e1e;
+        }
+
+        .features .desc {
+            font-size: 0.95rem;
+            color: #4f4f4f;
+        }
+
+        .closing {
+            margin-top: 3.8rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e2ddd8;
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        .closing p {
+            margin-bottom: 0.6rem;
+            font-size: 0.95rem;
+        }
+
+        .closing .muted {
+            color: #918b85;
+            font-size: 0.9rem;
+        }
+
+        .faq-mini {
+            margin: 3rem 0 1.5rem;
+            background: #f6f4f1;
+            padding: 1.6rem 1.8rem;
+            border-left: 2px solid #d0c8c0;
+        }
+
+        .faq-mini strong {
+            font-weight: 500;
+            display: block;
+            margin-bottom: 0.3rem;
+            font-size: 0.95rem;
+            color: #2d2d2d;
+        }
+
+        .faq-mini p {
+            margin-bottom: 0.2rem;
+            font-size: 0.9rem;
+            color: #3c3c3c;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #e5e0db;
+            margin: 1.8rem 0;
+        }
+
+        .footer-note {
+            font-size: 0.8rem;
+            color: #a6a09a;
+            letter-spacing: 0.02em;
+            margin-top: 1.5rem;
+        }
+
+        @media (max-width: 500px) {
+            body {
+                padding: 1.5rem 0.8rem;
+            }
+            h1 {
+                font-size: 1.9rem;
+            }
+            h2 {
+                font-size: 1.3rem;
+            }
+            .features li {
+                padding: 1.1rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- 开场短句 -->
+        <div class="opening">
+            <h1>上次你来，还是夏天。</h1>
+            <p>浏览器书签里那个位置，它还在。有些地方值得绕路回来，<a href="https://cnweb-cn-leyu.com">leyu</a> 就是其中之一。</p>
+            <div class="signature-line">—— 安静地保持着，等你再打开。</div>
+        </div>
+
+        <!-- 承接段落：收藏与再度访问 -->
+        <p>收藏夹里的链接，大部分落满了灰。但偶尔，你会想起某个页面，某一组文字，或一种不吵闹的界面气质。leyu 一直在那里，结构没变，节奏没变，连配色都还是你熟悉的极简留白。它不是为了被一次次重新发现，而是为了让你每一次回来，都不需要重新适应。</p>
+
+        <p>持续关注，不一定要每天点开。更像是你知道某个角落是可靠的，想找的时候，它就在。leyu 没有推送，不弹窗，不追着你更新。它只提供一种稳定的存在感——一种你愿意主动记住的坐标。</p>
+
+        <!-- 特点列表（差异化卡片） -->
+        <h2>为什么总会回来</h2>
+        <ul class="features">
+            <li>
+                <span class="term">不追逐目光</span>
+                <span class="desc">没有闪烁的横幅，没有强制通知。leyu 把安静当作一种功能，让你专注于内容本身，而不是被界面催促。</span>
+            </li>
+            <li>
+                <span class="term">收藏即入口</span>
+                <span class="desc">不需要每次搜索，不需要关注社交账号。一个书签就够了。leyu 的结构不轻易变动，你记得的路径依然有效。</span>
+            </li>
+            <li>
+                <span class="term">克制的表达</span>
+                <span class="desc">不堆砌形容词，不制造焦虑。每一段文字都经过修剪，留下恰好够用的信息，和一点呼吸感。</span>
+            </li>
+            <li>
+                <span class="term">持续未变，但未陈旧</span>
+                <span class="desc">风格稳定，却不僵硬。细微的调整会自然发生，但不会打破你已经习惯的阅读秩序。leyu 像一本常翻常新的旧书。</span>
+            </li>
+        </ul>
+
+        <!-- 场景提示：什么时候会想起 leyu -->
+        <p>深夜想读点不费力的东西，或者白天需要短暂抽离的时候，leyu 是一个合适的目的地。它不承诺改变什么，但至少不会消耗你的注意力。如果你也喜欢这种彼此不打扰的关系，不妨把链接留在顺手的位置。</p>
+
+        <!-- FAQ 摘要式段落 -->
+        <div class="faq-mini">
+            <strong>❖ 一些也许会问的事</strong>
+            <p>不需要注册，也不需要登录。leyu 没有会员体系，没有隐藏菜单。你看到的就是全部。</p>
+            <p>内容更新没有固定频率——有想说的就写，没有就安静。这种松弛感，或许正是它值得被收藏的原因。</p>
+        </div>
+
+        <!-- 温和结尾 -->
+        <div class="closing">
+            <p>互联网很大，能被记住的角落不多。</p>
+            <p>leyu 选择做其中之一——不喧哗，不膨胀，只是持续地在那里。如果你愿意，可以偶尔回来看看。</p>
+            <p class="muted">没有提醒，只有重逢。</p>
+            <hr>
+            <p style="margin-top: 0.6rem;">页面底端 · <a href="https://cnweb-cn-leyu.com">leyu</a> · 随时可以再次打开</p>
+        </div>
+
+        <div class="footer-note">
+            — 安静索引 · 无需登录 · 没有推送 —
+        </div>
+    </div>
+</body>
+</html>
